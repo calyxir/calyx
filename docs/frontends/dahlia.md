@@ -44,4 +44,4 @@ a confusing error or wrong program, please open an [issue][].
 [instructions]: https://github.com/cucapra/dahlia#set-it-up
 [issue]: https://github.com/cucapra/dahlia/issues
 [sbt]: https://www.scala-sbt.org/1.x/docs/Setup.html
-[scala]: https://docs.scala-lang.org/getting-started/index.html
+[scala]: https://docs.scala-lang.org/getting-started/
