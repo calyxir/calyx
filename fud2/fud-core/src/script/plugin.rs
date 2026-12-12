@@ -23,7 +23,7 @@ use super::{
 /// A collection of rules created from Rhai shell commands.
 ///
 /// This enum enforces if the input and output files of a shell command are unspecified, the
-/// dependancy graph for the commands is a linked-list.
+/// dependency graph for the commands is a linked-list.
 enum ShellCommands {
     /// This is a collection of rules whose dependency graph is guaranteed to form a sequence. It
     /// corresponds to commands added with the function defined by `reg_shell`.
